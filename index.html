@@ -1,0 +1,873 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lad & Associates — Smart Insurance for Every Wheel</title>
+  <meta name="description" content="Lad & Associates offers premium vehicle insurance solutions — 2-wheelers, 3-wheelers, cars, SUVs, and commercial fleets. Affordable rates, instant quote info." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ░░ CANVAS PARTICLES ░░ -->
+  <canvas id="particleCanvas"></canvas>
+
+  <!-- ░░ NAVIGATION ░░ -->
+  <header class="nav-header" id="navHeader">
+    <nav class="nav-container">
+      <a href="#home" class="nav-logo">
+        <div class="logo-icon">
+          <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+            <path d="M16 2L4 8V16C4 22.627 9.373 28 16 30C22.627 28 28 22.627 28 16V8L16 2Z" fill="url(#logoGrad)"/>
+            <path d="M11 16L14.5 19.5L21 13" stroke="#050D1A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+            <defs>
+              <linearGradient id="logoGrad" x1="4" y1="2" x2="28" y2="30" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#00E5CC"/>
+                <stop offset="100%" stop-color="#0066FF"/>
+              </linearGradient>
+            </defs>
+          </svg>
+        </div>
+        <div class="logo-text">
+          <span class="logo-name">Lad <span class="logo-amp">&</span> Associates</span>
+          <span class="logo-tagline">Insurance Service</span>
+        </div>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="nav-link">Home</a></li>
+        <li><a href="#policies" class="nav-link">Policy Types</a></li>
+        <li><a href="#pricing" class="nav-link">Vehicle Pricing</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+        <li>
+          <a href="#pricing" class="nav-cta">
+            <span>Get Instant Quote Info</span>
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+              <path d="M3 8H13M9 4L13 8L9 12" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </a>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ░░ HERO SECTION ░░ -->
+    <section class="hero" id="home">
+      <div class="hero-bg-mesh"></div>
+      <div class="hero-glow hero-glow-1"></div>
+      <div class="hero-glow hero-glow-2"></div>
+      <div class="hero-glow hero-glow-3"></div>
+
+      <div class="hero-content">
+        <div class="hero-badge reveal">
+          <span class="badge-dot"></span>
+          Trusted Insurance Partner Since Day One
+        </div>
+
+        <h1 class="hero-headline reveal reveal-delay-1">
+          Smart Insurance<br/>
+          <span class="headline-gradient">for Every Wheel</span><br/>
+          on the Road.
+        </h1>
+
+        <p class="hero-subtext reveal reveal-delay-2">
+          Lad &amp; Associates is your premier insurance service delivering tailored vehicle protection — from nimble two-wheelers to heavy commercial fleets. We specialise in <strong>3rd-Party Liability</strong> and <strong>Comprehensive Coverage</strong> plans built around your needs and budget.
+        </p>
+
+        <div class="hero-actions reveal reveal-delay-3">
+          <a href="#pricing" class="btn-primary">
+            Explore Pricing
+            <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
+              <path d="M3.75 9H14.25M10.5 5.25L14.25 9L10.5 12.75" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </a>
+          <a href="#policies" class="btn-secondary">View Policy Types</a>
+        </div>
+
+        <div class="hero-stats reveal reveal-delay-4">
+          <div class="stat-item">
+            <span class="stat-number">4+</span>
+            <span class="stat-label">Vehicle Categories</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat-item">
+            <span class="stat-number">₹850</span>
+            <span class="stat-label">Policies Start From</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat-item">
+            <span class="stat-number">100%</span>
+            <span class="stat-label">Claim Support</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-visual reveal reveal-delay-2">
+        <div class="hero-card-stack">
+          <div class="floating-card card-back">
+            <div class="fc-label">Comprehensive Cover</div>
+            <div class="fc-value">Active</div>
+            <div class="fc-bar"><div class="fc-bar-fill" style="width:85%"></div></div>
+          </div>
+          <div class="floating-card card-mid">
+            <div class="fc-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                <path d="M12 2L3 7V13C3 17.97 7.02 22.59 12 24C16.98 22.59 21 17.97 21 13V7L12 2Z" fill="url(#cardGrad)"/>
+                <path d="M8.5 12L11 14.5L15.5 10" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                <defs>
+                  <linearGradient id="cardGrad" x1="3" y1="2" x2="21" y2="24" gradientUnits="userSpaceOnUse">
+                    <stop offset="0%" stop-color="#00E5CC"/>
+                    <stop offset="100%" stop-color="#0066FF"/>
+                  </linearGradient>
+                </defs>
+              </svg>
+            </div>
+            <div class="fc-title">Policy Active</div>
+            <div class="fc-subtitle">All risks covered</div>
+            <div class="fc-chips">
+              <span class="fc-chip">OD Cover</span>
+              <span class="fc-chip">3rd Party</span>
+              <span class="fc-chip">Zero Dep</span>
+            </div>
+          </div>
+          <div class="floating-card card-front">
+            <div class="fc-label">Premium Due</div>
+            <div class="fc-price">₹2,500<span>/yr</span></div>
+            <div class="fc-status">
+              <span class="status-dot"></span> Protected
+            </div>
+
+            <div class="fci">
+              <div>
+                <strong>Office Address</strong>
+                <span>PKP Behind HESCOM,<br/>Khanapur - 591302,<br/>Belgaum</span>
+              </div>
+            </div>
+
+        </div>
+      </div>
+
+      <div class="hero-scroll-hint">
+        <span>Scroll to explore</span>
+        <div class="scroll-line"></div>
+      </div>
+    </section>
+
+    <!-- ░░ TRUST STRIP ░░ -->
+    <section class="trust-strip">
+      <div class="trust-container">
+        <div class="trust-item">
+          <svg width="22" height="22" viewBox="0 0 22 22" fill="none"><path d="M11 1L13.9 7.6L21 8.6L16 13.4L17.2 20.5L11 17.1L4.8 20.5L6 13.4L1 8.6L8.1 7.6L11 1Z" fill="url(#tg1)" stroke="url(#tg1)" stroke-width="1.5" stroke-linejoin="round"/><defs><linearGradient id="tg1" x1="1" y1="1" x2="21" y2="21" gradientUnits="userSpaceOnUse"><stop stop-color="#00E5CC"/><stop offset="1" stop-color="#0066FF"/></linearGradient></defs></svg>
+          <span>IRDAI Compliant Policies</span>
+        </div>
+        <div class="trust-dot"></div>
+        <div class="trust-item">
+          <svg width="22" height="22" viewBox="0 0 22 22" fill="none"><circle cx="11" cy="11" r="9" stroke="url(#tg2)" stroke-width="1.8"/><path d="M7 11L10 14L15 9" stroke="url(#tg2)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><defs><linearGradient id="tg2" x1="2" y1="2" x2="20" y2="20" gradientUnits="userSpaceOnUse"><stop stop-color="#00E5CC"/><stop offset="1" stop-color="#0066FF"/></linearGradient></defs></svg>
+          <span>Instant Policy Issuance</span>
+        </div>
+        <div class="trust-dot"></div>
+        <div class="trust-item">
+          <svg width="22" height="22" viewBox="0 0 22 22" fill="none"><path d="M11 2C6.03 2 2 6.03 2 11C2 15.97 6.03 20 11 20C15.97 20 20 15.97 20 11" stroke="url(#tg3)" stroke-width="1.8" stroke-linecap="round"/><path d="M15 2L20 7L15 12" stroke="url(#tg3)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><defs><linearGradient id="tg3" x1="2" y1="2" x2="20" y2="20" gradientUnits="userSpaceOnUse"><stop stop-color="#00E5CC"/><stop offset="1" stop-color="#0066FF"/></linearGradient></defs></svg>
+          <span>Hassle-Free Renewals</span>
+        </div>
+        <div class="trust-dot"></div>
+        <div class="trust-item">
+          <svg width="22" height="22" viewBox="0 0 22 22" fill="none"><path d="M3 11H19M11 3V19" stroke="url(#tg4)" stroke-width="1.8" stroke-linecap="round"/><circle cx="11" cy="11" r="9" stroke="url(#tg4)" stroke-width="1.8"/><defs><linearGradient id="tg4" x1="2" y1="2" x2="20" y2="20" gradientUnits="userSpaceOnUse"><stop stop-color="#00E5CC"/><stop offset="1" stop-color="#0066FF"/></linearGradient></defs></svg>
+          <span>All Vehicle Types Covered</span>
+        </div>
+        <div class="trust-dot"></div>
+        <div class="trust-item">
+          <svg width="22" height="22" viewBox="0 0 22 22" fill="none"><path d="M11 2L13.5 8.5H20.5L14.8 12.5L17 19L11 15L5 19L7.2 12.5L1.5 8.5H8.5L11 2Z" fill="none" stroke="url(#tg5)" stroke-width="1.8" stroke-linejoin="round"/><defs><linearGradient id="tg5" x1="1.5" y1="2" x2="20.5" y2="19" gradientUnits="userSpaceOnUse"><stop stop-color="#00E5CC"/><stop offset="1" stop-color="#0066FF"/></linearGradient></defs></svg>
+          <span>Dedicated Claim Assistance</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ░░ POLICY TYPES SECTION ░░ -->
+    <section class="policies" id="policies">
+      <div class="section-container">
+        <div class="section-header reveal">
+          <div class="section-eyebrow">What We Offer</div>
+          <h2 class="section-title">Policy Types <span class="title-accent">Deep-Dive</span></h2>
+          <p class="section-subtitle">Choose the right level of protection for your vehicle. Every policy is designed to give you maximum value and peace of mind.</p>
+        </div>
+
+        <div class="policy-grid">
+
+          <!-- Card 1: 3rd Party -->
+          <div class="policy-card reveal" data-delay="0">
+            <div class="policy-card-glow"></div>
+            <div class="policy-card-header">
+              <div class="policy-icon policy-icon-blue">
+                <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
+                  <path d="M14 3L4 8V15C4 20.52 8.48 25.5 14 27C19.52 25.5 24 20.52 24 15V8L14 3Z" fill="url(#pi1)"/>
+                  <path d="M10 14L13 17L18 12" stroke="white" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+                  <defs><linearGradient id="pi1" x1="4" y1="3" x2="24" y2="27" gradientUnits="userSpaceOnUse"><stop stop-color="#0066FF"/><stop offset="1" stop-color="#0044CC"/></linearGradient></defs>
+                </svg>
+              </div>
+              <div class="policy-badge policy-badge-required">Legally Required</div>
+            </div>
+            <h3 class="policy-title">3rd-Party Liability</h3>
+            <p class="policy-desc">The mandatory minimum — legally required for all vehicles on Indian roads. Protects you from financial liability arising from accidents involving third parties.</p>
+            <ul class="policy-features">
+              <li>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="7" fill="rgba(0,102,255,0.15)"/><path d="M5 8L7 10L11 6" stroke="#0066FF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                Legal compliance under Motor Vehicles Act
+              </li>
+              <li>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="7" fill="rgba(0,102,255,0.15)"/><path d="M5 8L7 10L11 6" stroke="#0066FF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                Bodily injury &amp; death liability coverage
+              </li>
+              <li>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="7" fill="rgba(0,102,255,0.15)"/><path d="M5 8L7 10L11 6" stroke="#0066FF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                Third-party property damage up to ₹7.5 Lakh
+              </li>
+              <li>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="7" fill="rgba(0,102,255,0.15)"/><path d="M5 8L7 10L11 6" stroke="#0066FF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                Personal accident cover for owner-driver
+              </li>
+              <li>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="7" fill="rgba(0,102,255,0.15)"/><path d="M5 8L7 10L11 6" stroke="#0066FF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                Most affordable premium option available
+              </li>
+            </ul>
+            <div class="policy-footer">
+              <span class="policy-ideal">Ideal for: Budget-conscious owners seeking legal compliance</span>
+            </div>
+          </div>
+
+          <!-- Card 2: Comprehensive -->
+          <div class="policy-card policy-card-featured reveal" data-delay="1">
+            <div class="policy-card-glow"></div>
+            <div class="featured-ribbon">Most Popular</div>
+            <div class="policy-card-header">
+              <div class="policy-icon policy-icon-teal">
+                <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
+                  <rect x="3" y="3" width="22" height="22" rx="6" fill="url(#pi2)"/>
+                  <path d="M9 14L12.5 17.5L19 11" stroke="white" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+                  <defs><linearGradient id="pi2" x1="3" y1="3" x2="25" y2="25" gradientUnits="userSpaceOnUse"><stop stop-color="#00E5CC"/><stop offset="1" stop-color="#00A896"/></linearGradient></defs>
+                </svg>
+              </div>
+              <div class="policy-badge policy-badge-popular">Full Protection</div>
+            </div>
+            <h3 class="policy-title">Comprehensive Policy</h3>
+            <p class="policy-desc">The complete shield for your vehicle. Covers everything from accidents and theft to natural disasters — your vehicle is protected in every scenario.</p>
+            <ul class="policy-features">
+              <li>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="7" fill="rgba(0,229,204,0.15)"/><path d="M5 8L7 10L11 6" stroke="#00E5CC" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                Own Damage (OD) cover for your vehicle
+              </li>
+              <li>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="7" fill="rgba(0,229,204,0.15)"/><path d="M5 8L7 10L11 6" stroke="#00E5CC" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                Theft &amp; total loss protection
+              </li>
+              <li>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="7" fill="rgba(0,229,204,0.15)"/><path d="M5 8L7 10L11 6" stroke="#00E5CC" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                Fire damage &amp; explosion coverage
+              </li>
+              <li>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="7" fill="rgba(0,229,204,0.15)"/><path d="M5 8L7 10L11 6" stroke="#00E5CC" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                Natural calamities: floods, cyclones, earthquakes
+              </li>
+              <li>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="7" fill="rgba(0,229,204,0.15)"/><path d="M5 8L7 10L11 6" stroke="#00E5CC" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                Includes all 3rd-Party Liability benefits
+              </li>
+            </ul>
+            <div class="policy-footer">
+              <span class="policy-ideal">Ideal for: New vehicles &amp; owners wanting complete peace of mind</span>
+            </div>
+          </div>
+
+          <!-- Card 3: Add-Ons -->
+          <div class="policy-card reveal" data-delay="2">
+            <div class="policy-card-glow"></div>
+            <div class="policy-card-header">
+              <div class="policy-icon policy-icon-purple">
+                <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
+                  <path d="M14 3L25 9V19L14 25L3 19V9L14 3Z" fill="url(#pi3)"/>
+                  <path d="M14 10V14M14 18H14.01" stroke="white" stroke-width="2.2" stroke-linecap="round"/>
+                  <defs><linearGradient id="pi3" x1="3" y1="3" x2="25" y2="25" gradientUnits="userSpaceOnUse"><stop stop-color="#7B68EE"/><stop offset="1" stop-color="#5A4FCF"/></linearGradient></defs>
+                </svg>
+              </div>
+              <div class="policy-badge policy-badge-addon">Customisable</div>
+            </div>
+            <h3 class="policy-title">Add-On Covers</h3>
+            <p class="policy-desc">Supercharge your comprehensive policy with powerful add-ons. Tailor your coverage to match your lifestyle and driving habits precisely.</p>
+            <ul class="policy-features">
+              <li>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="7" fill="rgba(123,104,238,0.15)"/><path d="M5 8L7 10L11 6" stroke="#7B68EE" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                <strong>Zero Depreciation</strong> — full claim without deductions
+              </li>
+              <li>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="7" fill="rgba(123,104,238,0.15)"/><path d="M5 8L7 10L11 6" stroke="#7B68EE" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                <strong>Engine Protection</strong> — covers hydrostatic lock &amp; oil leakage
+              </li>
+              <li>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="7" fill="rgba(123,104,238,0.15)"/><path d="M5 8L7 10L11 6" stroke="#7B68EE" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                <strong>Roadside Assistance</strong> — 24/7 towing &amp; emergency help
+              </li>
+              <li>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="7" fill="rgba(123,104,238,0.15)"/><path d="M5 8L7 10L11 6" stroke="#7B68EE" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                <strong>Return to Invoice</strong> — get full purchase price on total loss
+              </li>
+              <li>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="7" fill="rgba(123,104,238,0.15)"/><path d="M5 8L7 10L11 6" stroke="#7B68EE" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                <strong>Consumables Cover</strong> — nuts, bolts, engine oil included
+              </li>
+            </ul>
+            <div class="policy-footer">
+              <span class="policy-ideal">Ideal for: Premium vehicle owners &amp; frequent long-distance drivers</span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ░░ VEHICLE PRICING SECTION ░░ -->
+    <section class="pricing" id="pricing">
+      <div class="pricing-bg-glow"></div>
+      <div class="section-container">
+        <div class="section-header reveal">
+          <div class="section-eyebrow">Transparent Pricing</div>
+          <h2 class="section-title">Vehicle <span class="title-accent">Pricing</span> Explorer</h2>
+          <p class="section-subtitle">Select your vehicle category below to instantly view pricing details and available discounts. No hidden charges, no surprises.</p>
+        </div>
+
+        <!-- Tab Switcher -->
+        <div class="pricing-tabs reveal">
+          <button class="pricing-tab active" data-tab="two-wheeler">
+            <div class="tab-icon">
+              <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+                <circle cx="8" cy="22" r="5" stroke="currentColor" stroke-width="2"/>
+                <circle cx="24" cy="22" r="5" stroke="currentColor" stroke-width="2"/>
+                <path d="M8 22L13 10H19L24 22" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M16 10V7M13 7H19" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <span class="tab-label">2-Wheeler</span>
+            <span class="tab-sub">Bikes &amp; Scooters</span>
+          </button>
+
+          <button class="pricing-tab" data-tab="three-wheeler">
+            <div class="tab-icon">
+              <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+                <rect x="4" y="10" width="20" height="12" rx="3" stroke="currentColor" stroke-width="2"/>
+                <circle cx="9" cy="24" r="3.5" stroke="currentColor" stroke-width="2"/>
+                <circle cx="23" cy="24" r="3.5" stroke="currentColor" stroke-width="2"/>
+                <path d="M24 10V8C24 7 23 6 22 6H14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                <path d="M4 16H24" stroke="currentColor" stroke-width="1.5" stroke-dasharray="2 2"/>
+              </svg>
+            </div>
+            <span class="tab-label">3-Wheeler</span>
+            <span class="tab-sub">Commercial</span>
+          </button>
+
+          <button class="pricing-tab" data-tab="four-wheeler-private">
+            <div class="tab-icon">
+              <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+                <path d="M5 18L8 10H24L27 18V22H5V18Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+                <circle cx="10" cy="24" r="3" stroke="currentColor" stroke-width="2"/>
+                <circle cx="22" cy="24" r="3" stroke="currentColor" stroke-width="2"/>
+                <path d="M10 10L12 6H20L22 10" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+                <path d="M5 18H27" stroke="currentColor" stroke-width="1.5"/>
+              </svg>
+            </div>
+            <span class="tab-label">4-Wheeler</span>
+            <span class="tab-sub">Private Cars &amp; SUVs</span>
+          </button>
+
+          <button class="pricing-tab" data-tab="commercial">
+            <div class="tab-icon">
+              <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+                <rect x="2" y="12" width="20" height="12" rx="2" stroke="currentColor" stroke-width="2"/>
+                <path d="M22 16H27L30 20V24H22V16Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+                <circle cx="7" cy="26" r="3" stroke="currentColor" stroke-width="2"/>
+                <circle cx="17" cy="26" r="3" stroke="currentColor" stroke-width="2"/>
+                <circle cx="27" cy="26" r="3" stroke="currentColor" stroke-width="2"/>
+              </svg>
+            </div>
+            <span class="tab-label">Commercial</span>
+            <span class="tab-sub">4-Wheeler &amp; Above</span>
+          </button>
+        </div>
+
+        <!-- Pricing Panels -->
+        <div class="pricing-panels">
+
+          <!-- 2-Wheeler Panel -->
+          <div class="pricing-panel active" id="panel-two-wheeler">
+            <div class="panel-inner">
+              <div class="panel-left">
+                <div class="panel-eyebrow">2-Wheeler Insurance</div>
+                <h3 class="panel-title">Bikes &amp; Scooters</h3>
+                <p class="panel-desc">Whether you ride a daily commuter scooter or a powerful sports bike, we have the perfect policy to keep you protected on every journey.</p>
+                <div class="panel-price-block">
+                  <div class="price-label">Policies start at just</div>
+                  <div class="price-amount">₹850<span class="price-unit">/ year</span></div>
+                  <div class="price-note">*Applicable for standard 3rd-Party Liability policies. Comprehensive rates vary by CC &amp; IDV.</div>
+                </div>
+                <div class="panel-features">
+                  <div class="pf-item"><span class="pf-dot"></span>Covers all engine capacities (up to 350cc &amp; above)</div>
+                  <div class="pf-item"><span class="pf-dot"></span>Both 3rd-Party &amp; Comprehensive options available</div>
+                  <div class="pf-item"><span class="pf-dot"></span>Add-on: Zero Depreciation &amp; Roadside Assistance</div>
+                  <div class="pf-item"><span class="pf-dot"></span>Instant policy issuance — no paperwork hassle</div>
+                </div>
+                <a href="#contact" class="panel-cta">Get Quote Info <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8H13M9 4L13 8L9 12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+              </div>
+              <div class="panel-right">
+                <div class="price-card-visual">
+                  <div class="pcv-header">
+                    <span class="pcv-type">2-Wheeler</span>
+                    <span class="pcv-badge pcv-badge-green">Best Value</span>
+                  </div>
+                  <div class="pcv-vehicle-icon">
+                    <svg width="80" height="60" viewBox="0 0 80 60" fill="none">
+                      <circle cx="18" cy="44" r="12" stroke="url(#vg1)" stroke-width="3"/>
+                      <circle cx="62" cy="44" r="12" stroke="url(#vg1)" stroke-width="3"/>
+                      <circle cx="18" cy="44" r="4" fill="url(#vg1)"/>
+                      <circle cx="62" cy="44" r="4" fill="url(#vg1)"/>
+                      <path d="M18 44L28 20H44L62 44" stroke="url(#vg1)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+                      <path d="M40 20V14M36 14H44" stroke="url(#vg1)" stroke-width="2.5" stroke-linecap="round"/>
+                      <path d="M44 20L50 32H62" stroke="url(#vg1)" stroke-width="2.5" stroke-linecap="round"/>
+                      <defs><linearGradient id="vg1" x1="6" y1="14" x2="74" y2="56" gradientUnits="userSpaceOnUse"><stop stop-color="#00E5CC"/><stop offset="1" stop-color="#0066FF"/></linearGradient></defs>
+                    </svg>
+                  </div>
+                  <div class="pcv-breakdown">
+                    <div class="pcv-row"><span>3rd-Party (Base)</span><span class="pcv-val">₹850/yr</span></div>
+                    <div class="pcv-row"><span>Comprehensive</span><span class="pcv-val">From ₹1,200/yr</span></div>
+                    <div class="pcv-row"><span>Zero Dep Add-on</span><span class="pcv-val">+₹300/yr</span></div>
+                    <div class="pcv-divider"></div>
+                    <div class="pcv-row pcv-row-total"><span>Starting From</span><span class="pcv-val-total">₹850</span></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 3-Wheeler Panel -->
+          <div class="pricing-panel" id="panel-three-wheeler">
+            <div class="panel-inner">
+              <div class="panel-left">
+                <div class="panel-eyebrow">3-Wheeler Commercial Insurance</div>
+                <h3 class="panel-title">Auto-Rickshaws, Tumtums &amp; Delivery Loaders</h3>
+                <p class="panel-desc">We understand the livelihood of commercial 3-wheeler operators. Our specially crafted policies offer maximum protection at rates that won't eat into your earnings.</p>
+                <div class="panel-price-block panel-price-commercial">
+                  <div class="commercial-badge-large">
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M10 1L12.5 7H19L13.8 10.8L16 17L10 13.2L4 17L6.2 10.8L1 7H7.5L10 1Z" fill="white"/></svg>
+                    Special Commercial Discount Applied!
+                  </div>
+                  <div class="price-label">Highly Affordable Rates for Commercial Operators</div>
+                  <div class="price-tagline">Designed to protect your livelihood without breaking the bank</div>
+                </div>
+                <div class="panel-features">
+                  <div class="pf-item"><span class="pf-dot pf-dot-orange"></span>Covers passenger-carrying auto-rickshaws</div>
+                  <div class="pf-item"><span class="pf-dot pf-dot-orange"></span>Goods delivery loaders &amp; commercial tumtums</div>
+                  <div class="pf-item"><span class="pf-dot pf-dot-orange"></span>Passenger liability cover included</div>
+                  <div class="pf-item"><span class="pf-dot pf-dot-orange"></span>Special fleet discounts for multiple vehicles</div>
+                </div>
+                <a href="#contact" class="panel-cta panel-cta-orange">Get Commercial Quote <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8H13M9 4L13 8L9 12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+              </div>
+              <div class="panel-right">
+                <div class="price-card-visual price-card-commercial">
+                  <div class="pcv-header">
+                    <span class="pcv-type">3-Wheeler Commercial</span>
+                    <span class="pcv-badge pcv-badge-orange">Discount Applied</span>
+                  </div>
+                  <div class="pcv-vehicle-icon">
+                    <svg width="80" height="60" viewBox="0 0 80 60" fill="none">
+                      <rect x="10" y="18" width="44" height="26" rx="5" stroke="url(#vg2)" stroke-width="3"/>
+                      <circle cx="22" cy="50" r="8" stroke="url(#vg2)" stroke-width="3"/>
+                      <circle cx="58" cy="50" r="8" stroke="url(#vg2)" stroke-width="3"/>
+                      <circle cx="22" cy="50" r="3" fill="url(#vg2)"/>
+                      <circle cx="58" cy="50" r="3" fill="url(#vg2)"/>
+                      <path d="M54 18V14C54 13 53 12 52 12H30" stroke="url(#vg2)" stroke-width="2.5" stroke-linecap="round"/>
+                      <path d="M10 30H54" stroke="url(#vg2)" stroke-width="1.5" stroke-dasharray="3 3"/>
+                      <defs><linearGradient id="vg2" x1="10" y1="12" x2="66" y2="58" gradientUnits="userSpaceOnUse"><stop stop-color="#FF8C00"/><stop offset="1" stop-color="#FF4500"/></linearGradient></defs>
+                    </svg>
+                  </div>
+                  <div class="pcv-breakdown">
+                    <div class="pcv-row"><span>3rd-Party (Mandatory)</span><span class="pcv-val">Affordable Rates</span></div>
+                    <div class="pcv-row"><span>Comprehensive Cover</span><span class="pcv-val">Competitive Pricing</span></div>
+                    <div class="pcv-row"><span>Fleet Discount</span><span class="pcv-val pcv-val-green">Available</span></div>
+                    <div class="pcv-divider"></div>
+                    <div class="pcv-row pcv-row-total"><span>Special Discount</span><span class="pcv-val-total pcv-val-orange">Applied ✓</span></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 4-Wheeler Private Panel -->
+          <div class="pricing-panel" id="panel-four-wheeler-private">
+            <div class="panel-inner">
+              <div class="panel-left">
+                <div class="panel-eyebrow">Private 4-Wheeler Insurance</div>
+                <h3 class="panel-title">Cars &amp; SUVs</h3>
+                <p class="panel-desc">From compact hatchbacks to premium SUVs, our private car insurance plans offer comprehensive protection tailored to your vehicle's value and your driving needs.</p>
+                <div class="panel-price-block">
+                  <div class="price-label">Policies start at just</div>
+                  <div class="price-amount">₹2,500<span class="price-unit">/ year</span></div>
+                  <div class="price-note">*Applicable for standard 3rd-Party Liability policies. Comprehensive rates vary by IDV &amp; vehicle age.</div>
+                </div>
+                <div class="panel-features">
+                  <div class="pf-item"><span class="pf-dot"></span>All car segments: Hatchback, Sedan, SUV, MUV</div>
+                  <div class="pf-item"><span class="pf-dot"></span>Cashless repairs at 5000+ network garages</div>
+                  <div class="pf-item"><span class="pf-dot"></span>No Claim Bonus (NCB) up to 50% discount</div>
+                  <div class="pf-item"><span class="pf-dot"></span>Zero Depreciation &amp; Engine Protection add-ons</div>
+                </div>
+                <a href="#contact" class="panel-cta">Get Quote Info <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8H13M9 4L13 8L9 12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+              </div>
+              <div class="panel-right">
+                <div class="price-card-visual">
+                  <div class="pcv-header">
+                    <span class="pcv-type">Private 4-Wheeler</span>
+                    <span class="pcv-badge pcv-badge-blue">NCB Available</span>
+                  </div>
+                  <div class="pcv-vehicle-icon">
+                    <svg width="80" height="60" viewBox="0 0 80 60" fill="none">
+                      <path d="M10 38L16 22H64L70 38V46H10V38Z" stroke="url(#vg3)" stroke-width="3" stroke-linejoin="round"/>
+                      <circle cx="22" cy="48" r="7" stroke="url(#vg3)" stroke-width="3"/>
+                      <circle cx="58" cy="48" r="7" stroke="url(#vg3)" stroke-width="3"/>
+                      <circle cx="22" cy="48" r="3" fill="url(#vg3)"/>
+                      <circle cx="58" cy="48" r="3" fill="url(#vg3)"/>
+                      <path d="M22 22L26 12H54L58 22" stroke="url(#vg3)" stroke-width="2.5" stroke-linejoin="round"/>
+                      <path d="M10 38H70" stroke="url(#vg3)" stroke-width="1.5"/>
+                      <defs><linearGradient id="vg3" x1="10" y1="12" x2="70" y2="55" gradientUnits="userSpaceOnUse"><stop stop-color="#00E5CC"/><stop offset="1" stop-color="#0066FF"/></linearGradient></defs>
+                    </svg>
+                  </div>
+                  <div class="pcv-breakdown">
+                    <div class="pcv-row"><span>3rd-Party (Base)</span><span class="pcv-val">₹2,500/yr</span></div>
+                    <div class="pcv-row"><span>Comprehensive</span><span class="pcv-val">From ₹4,500/yr</span></div>
+                    <div class="pcv-row"><span>NCB Discount</span><span class="pcv-val pcv-val-green">Up to 50%</span></div>
+                    <div class="pcv-divider"></div>
+                    <div class="pcv-row pcv-row-total"><span>Starting From</span><span class="pcv-val-total">₹2,500</span></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Commercial 4-Wheeler+ Panel -->
+          <div class="pricing-panel" id="panel-commercial">
+            <div class="panel-inner">
+              <div class="panel-left">
+                <div class="panel-eyebrow">Commercial Fleet Insurance</div>
+                <h3 class="panel-title">Taxis, Goods Carriages &amp; Heavy Trucks</h3>
+                <p class="panel-desc">Powering India's commercial backbone — from city cabs to 10-wheeler highway giants. Our commercial fleet policies are engineered for operators who need maximum coverage at unbeatable rates.</p>
+
+                <div class="commercial-promo-banner">
+                  <div class="cpb-icon">🚛</div>
+                  <div class="cpb-content">
+                    <div class="cpb-title">Unbeatable Affordable Pricing for Commercial Fleets &amp; Heavy Trucks!</div>
+                    <div class="cpb-sub">Covering everything from city taxis to 10-wheeler highway giants</div>
+                  </div>
+                </div>
+
+                <div class="discount-sticker">
+                  <svg width="18" height="18" viewBox="0 0 18 18" fill="none"><path d="M9 1L11.2 6.5H17L12.4 9.9L14.2 15.5L9 12.1L3.8 15.5L5.6 9.9L1 6.5H6.8L9 1Z" fill="white"/></svg>
+                  Attractive Discounts available for 3-Wheeler and 4-Wheeler+ Commercial Vehicle Insurance!
+                </div>
+
+                <div class="panel-features">
+                  <div class="pf-item"><span class="pf-dot pf-dot-red"></span>Taxis &amp; app-based cab operators</div>
+                  <div class="pf-item"><span class="pf-dot pf-dot-red"></span>Goods carriages &amp; delivery trucks</div>
+                  <div class="pf-item"><span class="pf-dot pf-dot-red"></span>6-Wheeler, 8-Wheeler &amp; 10-Wheeler heavy trucks</div>
+                  <div class="pf-item"><span class="pf-dot pf-dot-red"></span>Fleet discounts for 5+ vehicles</div>
+                </div>
+                <a href="#contact" class="panel-cta panel-cta-red">Get Fleet Quote <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8H13M9 4L13 8L9 12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+              </div>
+              <div class="panel-right">
+                <div class="price-card-visual price-card-fleet">
+                  <div class="pcv-header">
+                    <span class="pcv-type">Commercial Fleet</span>
+                    <span class="pcv-badge pcv-badge-red">Fleet Discounts</span>
+                  </div>
+                  <div class="pcv-vehicle-icon">
+                    <svg width="80" height="55" viewBox="0 0 80 55" fill="none">
+                      <rect x="2" y="20" width="46" height="24" rx="3" stroke="url(#vg4)" stroke-width="2.5"/>
+                      <path d="M48 28H62L72 36V44H48V28Z" stroke="url(#vg4)" stroke-width="2.5" stroke-linejoin="round"/>
+                      <circle cx="14" cy="48" r="6" stroke="url(#vg4)" stroke-width="2.5"/>
+                      <circle cx="36" cy="48" r="6" stroke="url(#vg4)" stroke-width="2.5"/>
+                      <circle cx="62" cy="48" r="6" stroke="url(#vg4)" stroke-width="2.5"/>
+                      <circle cx="14" cy="48" r="2.5" fill="url(#vg4)"/>
+                      <circle cx="36" cy="48" r="2.5" fill="url(#vg4)"/>
+                      <circle cx="62" cy="48" r="2.5" fill="url(#vg4)"/>
+                      <defs><linearGradient id="vg4" x1="2" y1="20" x2="72" y2="54" gradientUnits="userSpaceOnUse"><stop stop-color="#FF4444"/><stop offset="1" stop-color="#CC0000"/></linearGradient></defs>
+                    </svg>
+                  </div>
+                  <div class="pcv-breakdown">
+                    <div class="pcv-row"><span>Taxis &amp; Cabs</span><span class="pcv-val">Competitive Rates</span></div>
+                    <div class="pcv-row"><span>Goods Carriages</span><span class="pcv-val">Fleet Pricing</span></div>
+                    <div class="pcv-row"><span>Heavy Trucks (6-10W)</span><span class="pcv-val">Custom Quotes</span></div>
+                    <div class="pcv-divider"></div>
+                    <div class="pcv-row pcv-row-total"><span>Fleet Discount</span><span class="pcv-val-total pcv-val-red">Attractive ✓</span></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ░░ WHY CHOOSE US ░░ -->
+    <section class="why-us">
+      <div class="section-container">
+        <div class="section-header reveal">
+          <div class="section-eyebrow">Why Lad &amp; Associates</div>
+          <h2 class="section-title">Built on <span class="title-accent">Trust</span> &amp; Expertise</h2>
+        </div>
+        <div class="why-grid">
+          <div class="why-card reveal" data-delay="0">
+            <div class="why-icon">
+              <svg width="32" height="32" viewBox="0 0 32 32" fill="none"><path d="M16 3L4 9V17C4 23.627 9.373 29 16 31C22.627 29 28 23.627 28 17V9L16 3Z" fill="url(#wg1)"/><path d="M11 16L14.5 19.5L21 13" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><defs><linearGradient id="wg1" x1="4" y1="3" x2="28" y2="31" gradientUnits="userSpaceOnUse"><stop stop-color="#00E5CC"/><stop offset="1" stop-color="#0066FF"/></linearGradient></defs></svg>
+            </div>
+            <h4>Expert Guidance</h4>
+            <p>Our experienced advisors help you choose the right policy — no jargon, no confusion, just clear honest advice.</p>
+          </div>
+          <div class="why-card reveal" data-delay="1">
+            <div class="why-icon">
+              <svg width="32" height="32" viewBox="0 0 32 32" fill="none"><circle cx="16" cy="16" r="12" stroke="url(#wg2)" stroke-width="2.5"/><path d="M16 10V16L20 20" stroke="url(#wg2)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><defs><linearGradient id="wg2" x1="4" y1="4" x2="28" y2="28" gradientUnits="userSpaceOnUse"><stop stop-color="#00E5CC"/><stop offset="1" stop-color="#0066FF"/></linearGradient></defs></svg>
+            </div>
+            <h4>Fast Processing</h4>
+            <p>From quote to policy issuance — we make the process lightning fast so you're covered without delay.</p>
+          </div>
+          <div class="why-card reveal" data-delay="2">
+            <div class="why-icon">
+              <svg width="32" height="32" viewBox="0 0 32 32" fill="none"><path d="M6 16C6 10.477 10.477 6 16 6V6C21.523 6 26 10.477 26 16V16C26 21.523 21.523 26 16 26V26" stroke="url(#wg3)" stroke-width="2.5" stroke-linecap="round"/><path d="M6 22L16 26L10 16" stroke="url(#wg3)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><defs><linearGradient id="wg3" x1="6" y1="6" x2="26" y2="26" gradientUnits="userSpaceOnUse"><stop stop-color="#00E5CC"/><stop offset="1" stop-color="#0066FF"/></linearGradient></defs></svg>
+            </div>
+            <h4>Claim Support</h4>
+            <p>We stand by you during claims — our team assists you through every step to ensure a smooth, stress-free settlement.</p>
+          </div>
+          <div class="why-card reveal" data-delay="3">
+            <div class="why-icon">
+              <svg width="32" height="32" viewBox="0 0 32 32" fill="none"><rect x="4" y="8" width="24" height="18" rx="4" stroke="url(#wg4)" stroke-width="2.5"/><path d="M4 14H28" stroke="url(#wg4)" stroke-width="2.5"/><path d="M10 20H14M18 20H22" stroke="url(#wg4)" stroke-width="2.5" stroke-linecap="round"/><defs><linearGradient id="wg4" x1="4" y1="8" x2="28" y2="26" gradientUnits="userSpaceOnUse"><stop stop-color="#00E5CC"/><stop offset="1" stop-color="#0066FF"/></linearGradient></defs></svg>
+            </div>
+            <h4>Affordable Premiums</h4>
+            <p>We compare across insurers to find you the best rates — maximum coverage at minimum cost, every single time.</p>
+          </div>
+          <div class="why-card reveal" data-delay="4">
+            <div class="why-icon">
+              <svg width="32" height="32" viewBox="0 0 32 32" fill="none"><circle cx="16" cy="16" r="12" stroke="url(#wg5)" stroke-width="2.5"/><path d="M12 16H20M16 12V20" stroke="url(#wg5)" stroke-width="2.5" stroke-linecap="round"/><defs><linearGradient id="wg5" x1="4" y1="4" x2="28" y2="28" gradientUnits="userSpaceOnUse"><stop stop-color="#00E5CC"/><stop offset="1" stop-color="#0066FF"/></linearGradient></defs></svg>
+            </div>
+            <h4>Extra Loyalty Discount to Gross Premium</h4>
+            <p>Special loyalty discounts available on gross premium for valued customers and long-term policy holders.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ░░ FAQ SECTION ░░ -->
+    <section class="faq" id="faq">
+      <div class="section-container">
+        <div class="section-header reveal">
+          <div class="section-eyebrow">Got Questions?</div>
+          <h2 class="section-title">Frequently Asked <span class="title-accent">Questions</span></h2>
+          <p class="section-subtitle">Everything you need to know about vehicle insurance — answered simply and clearly.</p>
+        </div>
+
+        <div class="faq-grid">
+          <div class="faq-item reveal" data-delay="0">
+            <button class="faq-question" aria-expanded="false">
+              <span>Is vehicle insurance mandatory in India?</span>
+              <div class="faq-icon">
+                <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M5 8L10 13L15 8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </div>
+            </button>
+            <div class="faq-answer">
+              <p>Yes, absolutely. Under the Motor Vehicles Act, 1988, at least a 3rd-Party Liability insurance policy is legally mandatory for all vehicles operating on Indian roads. Driving without valid insurance can result in fines, license suspension, or even imprisonment. Lad &amp; Associates makes it easy and affordable to stay compliant.</p>
+            </div>
+          </div>
+
+          <div class="faq-item reveal" data-delay="1">
+            <button class="faq-question" aria-expanded="false">
+              <span>What is the difference between 3rd-Party and Comprehensive insurance?</span>
+              <div class="faq-icon">
+                <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M5 8L10 13L15 8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </div>
+            </button>
+            <div class="faq-answer">
+              <p>A <strong>3rd-Party Liability</strong> policy covers damages or injuries caused to another person or their property in an accident — it does NOT cover your own vehicle. A <strong>Comprehensive Policy</strong> covers both third-party liabilities AND damages to your own vehicle from accidents, theft, fire, and natural calamities. Comprehensive is always the recommended choice for newer or higher-value vehicles.</p>
+            </div>
+          </div>
+
+          <div class="faq-item reveal" data-delay="2">
+            <button class="faq-question" aria-expanded="false">
+              <span>What is Zero Depreciation cover and do I need it?</span>
+              <div class="faq-icon">
+                <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M5 8L10 13L15 8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </div>
+            </button>
+            <div class="faq-answer">
+              <p>Normally, when you make a claim, the insurer deducts depreciation on replaced parts — meaning you pay a portion out of pocket. <strong>Zero Depreciation</strong> (also called Nil Depreciation or Bumper-to-Bumper cover) eliminates this deduction, so you receive the full cost of repairs. It's highly recommended for vehicles under 5 years old and for premium or luxury vehicles where parts are expensive.</p>
+            </div>
+          </div>
+
+          <div class="faq-item reveal" data-delay="3">
+            <button class="faq-question" aria-expanded="false">
+              <span>How does No Claim Bonus (NCB) work?</span>
+              <div class="faq-icon">
+                <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M5 8L10 13L15 8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </div>
+            </button>
+            <div class="faq-answer">
+              <p>NCB is a reward for safe driving. If you don't make any claims during a policy year, you earn a discount on your next year's premium. The discount starts at 20% after the first claim-free year and can go up to 50% after five consecutive claim-free years. NCB is transferable when you switch insurers or buy a new vehicle — it's one of the best ways to reduce your premium over time.</p>
+            </div>
+          </div>
+
+          <div class="faq-item reveal" data-delay="4">
+            <button class="faq-question" aria-expanded="false">
+              <span>Are there special discounts for commercial vehicle operators?</span>
+              <div class="faq-icon">
+                <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M5 8L10 13L15 8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </div>
+            </button>
+            <div class="faq-answer">
+              <p>Yes! Lad &amp; Associates offers <strong>attractive discounts specifically for commercial vehicle operators</strong> — including 3-wheelers (auto-rickshaws, tumtums, delivery loaders) and commercial 4-wheelers and above (taxis, goods carriages, and heavy trucks). Fleet operators with 5 or more vehicles are eligible for additional fleet discounts. Contact us directly to get a customised commercial quote.</p>
+            </div>
+          </div>
+
+          <div class="faq-item reveal" data-delay="5">
+            <button class="faq-question" aria-expanded="false">
+              <span>How do I file a claim with Lad &amp; Associates?</span>
+              <div class="faq-icon">
+                <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M5 8L10 13L15 8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </div>
+            </button>
+            <div class="faq-answer">
+              <p>Filing a claim is straightforward. First, inform us immediately after an incident via phone or email. We'll guide you through the documentation required (FIR if applicable, photos, repair estimates). Our team coordinates directly with the insurer on your behalf to ensure your claim is processed quickly and fairly. We're with you every step of the way — from incident to settlement.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ░░ FOOTER / CONTACT ░░ -->
+  <footer class="footer" id="contact">
+    <div class="footer-glow"></div>
+    <div class="footer-container">
+
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="#home" class="nav-logo footer-logo">
+            <div class="logo-icon">
+              <svg width="36" height="36" viewBox="0 0 32 32" fill="none">
+                <path d="M16 2L4 8V16C4 22.627 9.373 28 16 30C22.627 28 28 22.627 28 16V8L16 2Z" fill="url(#footerLogoGrad)"/>
+                <path d="M11 16L14.5 19.5L21 13" stroke="#050D1A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                <defs>
+                  <linearGradient id="footerLogoGrad" x1="4" y1="2" x2="28" y2="30" gradientUnits="userSpaceOnUse">
+                    <stop offset="0%" stop-color="#00E5CC"/>
+                    <stop offset="100%" stop-color="#0066FF"/>
+                  </linearGradient>
+                </defs>
+              </svg>
+            </div>
+            <div class="logo-text">
+              <span class="logo-name">Lad <span class="logo-amp">&</span> Associates</span>
+              <span class="logo-tagline">Insurance Service</span>
+            </div>
+          </a>
+          <p class="footer-brand-desc">Your trusted partner for comprehensive vehicle insurance solutions. Protecting every wheel on the road with affordable, reliable coverage.</p>
+          <div class="footer-social">
+            <a href="#" class="social-link" aria-label="Facebook">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+            </a>
+            <a href="#" class="social-link" aria-label="Instagram">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+            </a>
+            <a href="#" class="social-link" aria-label="WhatsApp">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="footer-links-col">
+          <h5 class="footer-col-title">Quick Links</h5>
+          <ul class="footer-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#policies">Policy Types</a></li>
+            <li><a href="#pricing">Vehicle Pricing</a></li>
+            <li><a href="#faq">FAQs</a></li>
+            <li><a href="#contact">Contact Us</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-links-col">
+          <h5 class="footer-col-title">Insurance Types</h5>
+          <ul class="footer-links">
+            <li><a href="#pricing">2-Wheeler Insurance</a></li>
+            <li><a href="#pricing">3-Wheeler Commercial</a></li>
+            <li><a href="#pricing">Private Car Insurance</a></li>
+            <li><a href="#pricing">Commercial Fleet</a></li>
+            <li><a href="#policies">Add-On Covers</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-contact-col">
+          <h5 class="footer-col-title">Get In Touch</h5>
+          <div class="footer-contact-items">
+            <div class="fci">
+              <svg width="18" height="18" viewBox="0 0 18 18" fill="none"><path d="M9 1C5.686 1 3 3.686 3 7C3 11.5 9 17 9 17C9 17 15 11.5 15 7C15 3.686 12.314 1 9 1Z" stroke="url(#fcg1)" stroke-width="1.8"/><circle cx="9" cy="7" r="2.5" stroke="url(#fcg1)" stroke-width="1.8"/><defs><linearGradient id="fcg1" x1="3" y1="1" x2="15" y2="17" gradientUnits="userSpaceOnUse"><stop stop-color="#00E5CC"/><stop offset="1" stop-color="#0066FF"/></linearGradient></defs></svg>
+              <div>
+                <strong>Head Office</strong>
+                <span>PKP Behind HESCOM,<br/>Khanapur - 591302,<br/>Belgaum</span>
+              </div>
+            </div>
+            <div class="fci">
+              <svg width="18" height="18" viewBox="0 0 18 18" fill="none"><path d="M3 3H7L9 8L6.5 9.5C7.5 11.5 9.5 13.5 11.5 14.5L13 12L18 14V18C18 18 15 19 12 17C9 15 3 9 3 6C1 3 3 3 3 3Z" stroke="url(#fcg2)" stroke-width="1.8" stroke-linejoin="round"/><defs><linearGradient id="fcg2" x1="1" y1="3" x2="18" y2="18" gradientUnits="userSpaceOnUse"><stop stop-color="#00E5CC"/><stop offset="1" stop-color="#0066FF"/></linearGradient></defs></svg>
+              <div>
+                <strong>Phone</strong>
+                <span>+91 97416 19921<br/>+91 98445 26196</span>
+              </div>
+            </div>
+            <div class="fci">
+              <svg width="18" height="18" viewBox="0 0 18 18" fill="none"><rect x="1" y="4" width="16" height="11" rx="2" stroke="url(#fcg3)" stroke-width="1.8"/><path d="M1 7L9 12L17 7" stroke="url(#fcg3)" stroke-width="1.8" stroke-linecap="round"/><defs><linearGradient id="fcg3" x1="1" y1="4" x2="17" y2="15" gradientUnits="userSpaceOnUse"><stop stop-color="#00E5CC"/><stop offset="1" stop-color="#0066FF"/></linearGradient></defs></svg>
+              <div>
+                <strong>Email</strong>
+                <span>hanmantl@yahoo.com</span>
+              </div>
+            </div>
+            <div class="fci">
+              <svg width="18" height="18" viewBox="0 0 18 18" fill="none"><circle cx="9" cy="9" r="7" stroke="url(#fcg4)" stroke-width="1.8"/><path d="M9 5V9L12 12" stroke="url(#fcg4)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><defs><linearGradient id="fcg4" x1="2" y1="2" x2="16" y2="16" gradientUnits="userSpaceOnUse"><stop stop-color="#00E5CC"/><stop offset="1" stop-color="#0066FF"/></linearGradient></defs></svg>
+              <div>
+                <strong>Office Hours</strong>
+                <span>Mon–Sat: 9:00 AM – 7:00 PM<br/>Sunday: 10:00 AM – 2:00 PM</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div class="footer-bottom-left">
+          <p>&copy; 2025 Lad &amp; Associates Insurance Service. All Rights Reserved.</p>
+          <p class="footer-disclaimer">This website is for informational purposes only. All insurance products are subject to IRDAI regulations and individual insurer terms &amp; conditions.</p>
+        </div>
+        <div class="footer-bottom-right">
+          <a href="#">Privacy Policy</a>
+          <span>·</span>
+          <a href="#">Terms of Use</a>
+          <span>·</span>
+          <a href="#">Disclaimer</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
